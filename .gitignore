@@ -1,0 +1,18 @@
+# Build outputs
+/mxpack
+/result
+/result-*
+
+# Go test and coverage artefacts
+*.test
+*.out
+coverage.*
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+.direnv/
+.envrc
+
+mxpack.toml

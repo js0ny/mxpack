@@ -1,0 +1,24 @@
+version = 1
+
+[matrix]
+homeserver = "https://matrix.example.com"
+# Optional: reference an external secret file (never commit plaintext tokens).
+# You can also provide MXPACK_ACCESS_TOKEN, MXPACK_ACCESS_TOKEN_FILE, or
+# --access-token-file at invocation time.
+# access_token_file = "/run/secrets/mxpack_token"
+
+[defaults]
+# Event schema: "stable" (m.room.image_pack), "legacy" (im.ponies.room_emotes), or "both"
+schema = "stable"
+usage = ["sticker", "emoticon"]
+prune = false
+lockfile = "mxpack.lock.json"
+
+[[rooms]]
+id = "!exampleRoomId:example.com"
+name = "stickers"
+packs_dir = "packs"
+# Optional per-room overrides:
+# schema = "both"
+# prune = false
+# packs = ["blobcat"]
